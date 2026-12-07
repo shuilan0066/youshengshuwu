@@ -11,9 +11,9 @@
 
 | 文件 | 说明 | 大小 |
 | --- | --- | --- |
-| [有声小说书屋V7.4.zip](https://github.com/shuilan0066/-/raw/main/有声小说书屋V7.4.zip) | 完整压缩包（含主程序、control、HTML、藏书库），解压即用 | 约 29 MB |
+| [有声小说书屋V7.4.zip](https://github.com/shuilan0066/youshengshuwu/raw/main/有声小说书屋V7.4.zip) | 完整压缩包（含主程序、control、HTML、藏书库），解压即用 | 约 29 MB |
 
-> 下载后如遇 Windows 提示「未知开发者」，选择「更多信息 → 仍要运行」即可；首次运行会自行创建配置目录。
+> 请下载完整压缩包：`有声小说书屋.exe` 不能单独运行，必须与 `control/`、`HTML/`、`藏书库/` 放在一起。下载后如遇 Windows 提示「未知开发者」，选择「更多信息 → 仍要运行」即可；首次运行会自行创建配置目录。
 
 ## 主要功能
 
