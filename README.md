@@ -4,11 +4,23 @@
 
 ## 使用说明
 
-完整的图文教程、快速上手步骤与目录说明见 [使用说明.md](使用说明.md)。
+配套图文教程提供两种阅读方式，内容相同，按习惯选一种即可。
 
-> 微信教程链接在浏览器中打开时可能提示「环境异常」，复制链接在微信里打开即可。
+### 方式一：在 GitHub 直接读（推荐）
 
-## 教程目录
+| # | 教程 | 正文 |
+| --- | --- | --- |
+| 1 | 如何导入小说，生成自己的藏书 | [docs/01](docs/01-使用简介1.md) |
+| 2 | 如何朗读 TXT 小说 | [docs/02](docs/02-使用简介2.md) |
+| 3 | 如何将 TXT 小说生成本地藏书网站 | [docs/03](docs/03-使用简介3.md) |
+| 4 | 一键搭建本地书库：生词标注 + 翻译 + 朗读 + AI 伴读 | [docs/04](docs/04-使用简介4.md) |
+| 5 | 本地书籍一键生成手机 APP | [docs/05](docs/05-使用简介5.md) |
+| 6 | 如何 AI 伴读？ | [docs/06](docs/06-使用简介6.md) |
+| 7 | 如何搜索书中内容 | [docs/07](docs/07-使用简介7.md) |
+| 8 | 如何将 TXT 小说生成有声 MP3 及对应字幕 | [docs/08](docs/08-使用简介8.md) |
+| 9 | 多角色语音朗读 TXT 小说 | [docs/09](docs/09-使用简介9.md) |
+
+### 方式二：在微信里读
 
 1. [使用简介 1｜如何导入小说，生成自己的藏书](https://mp.weixin.qq.com/s?__biz=MzYzMTYyMTg0Mg==&mid=2247485484&idx=1&sn=1d3bbbf836c18071b20159445245fd67&scene=21#wechat_redirect)
 2. [使用简介 2｜如何朗读 TXT 小说](https://mp.weixin.qq.com/s?__biz=MzYzMTYyMTg0Mg==&mid=2247485517&idx=1&sn=866babf021db6778074fd8ceb366b430&scene=21#wechat_redirect)
@@ -19,6 +31,10 @@
 7. [使用简介 7｜如何搜索书中内容](https://mp.weixin.qq.com/s?__biz=MzYzMTYyMTg0Mg==&mid=2247485892&idx=1&sn=9fb1e8c0dc5561cb0ca645e2d4edd772&scene=21#wechat_redirect)
 8. [使用简介 8｜如何将 TXT 小说生成有声 MP3 及对应字幕](https://mp.weixin.qq.com/s?__biz=MzYzMTYyMTg0Mg==&mid=2247486114&idx=1&sn=3566a25621f412f1d1dc6f21ce738f4b&scene=21#wechat_redirect)
 9. [使用简介 9｜多角色语音朗读 TXT 小说](https://mp.weixin.qq.com/s/o9zVKz-YLwVpCoM03N-fbA)
+
+> 微信链接在电脑浏览器里打开常提示「环境异常」，复制到微信中打开即可。
+
+更完整的汇总说明见 [使用说明.md](使用说明.md)。
 
 ## 快速开始
 
@@ -33,3 +49,4 @@
 - `control/` — 运行控制、APK 与 JRE 环境
 - `HTML/` — 本地网页模板与前端资源
 - `藏书库/` — 内置古典小说书库（XML 书目）
+- `docs/` — 使用教程正文（Markdown + 配图），可直接在 GitHub 阅读
