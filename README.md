@@ -7,6 +7,15 @@
 - 官网：https://www.gudianxiaoshuo.com
 - 平台：Windows 客户端 / 本地网页 / 安卓 APP（一本书，三种形态）
 
+## 下载
+
+| 文件 | 说明 | 大小 |
+| --- | --- | --- |
+| [有声小说书屋V7.4.zip](https://github.com/shuilan0066/-/raw/main/有声小说书屋V7.4.zip) | 完整压缩包（含主程序、control、HTML、藏书库），解压即用 | 约 29 MB |
+| [有声小说书屋.exe](https://github.com/shuilan0066/-/raw/main/有声小说书屋.exe) | 仅主程序，需配合仓库中的 `control/`、`HTML/`、`藏书库/` 使用 | 约 8.6 MB |
+
+> 下载后如遇 Windows 提示「未知开发者」，选择「更多信息 → 仍要运行」即可；首次运行会自行创建配置目录。
+
 ## 主要功能
 
 1. **导入即分章**：TXT 小说文本、整个 TXT 文件夹、EPUB 电子书，直接拖入软件即可自动划分章节。
