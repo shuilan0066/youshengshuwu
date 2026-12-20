@@ -14,7 +14,7 @@
 | [有声小说书屋V8.0.zip](https://github.com/shuilan0066/youshengshuwu/releases/download/V8.0/V8.0.zip) | 完整压缩包（Release 直链，推荐） | 约 30 MB |
 | [有声小说书屋V8.0.zip](https://github.com/shuilan0066/youshengshuwu/raw/main/有声小说书屋V8.0.zip) | 完整压缩包（仓库内下载） | 约 30 MB |
 
-当前版本：**V8.0**（主程序 8.0.0.0）
+当前版本：**V8.0**（主程序 8.0.0.0）｜[8.0 新功能图文介绍 ↓](#v80-新增功能图文介绍)
 
 > 下载后如遇 Windows 提示「未知开发者」，选择「更多信息 → 仍要运行」即可；首次运行会自行创建配置目录。
 
@@ -23,20 +23,108 @@
 - **V8.0**（当前）：主程序升级至 8.0.0.0，新增竖排阅读、上百种朗读与页面效果、人物索引、全书搜索、摘录本、最近在读、批注列表、行线段线设置、朗读倒计时、关注本书、书签等功能。详见 [8.0 新功能介绍](https://mp.weixin.qq.com/s/X5GaQn-jc_KIJsx6ytSGZg)。
 - V7.5：完整包更新，同步下载链接与说明。
 
-## V8.0 新增功能
+## V8.0 新增功能（图文介绍）
 
-1. **横排 / 竖排自由切换**：正文可随时切换阅读方向。
-2. **朗读效果**：内置上百种朗读特效，可挑选喜欢的音色表现。
-3. **页面效果**：上百种页面显示效果，阅读界面自由搭配。
-4. **人物索引**：自动分析本书出现的人物，双击台词直接跳到对应正文段落。
-5. **全书搜索**：搜索结果双击即跳转到相应正文位置。
-6. **摘录本**：选中文字右键「收藏摘录」，摘录本里点一下即可跳回原文。
-7. **最近在读**：列出近期阅读记录，双击任一项进入对应章节。
-8. **批注列表**：开启标注后，选中文字即可弹出多色快速标注。
-9. **行线、段线设置**：可调整行线与段线的显示方式。
-10. **朗读倒计时**：可设定朗读时长，到点自动停止。
-11. **关注本书**：右键「关注本书」，加入关注列表集中管理。
-12. **书签**：正文右键加入书签，在书签处右键「打开书签」直达对应章节。
+8.0 新增了竖排阅读、上百种朗读与页面效果，以及人物索引、全书搜索、摘录本、最近在读、批注列表、朗读倒计时、书签等功能。以下逐项演示。
+
+### 1. 横排、竖排自由切换
+
+正文可在横排与竖排之间随时切换。
+
+<p align="center"><img src="docs/v8/01.png" width="640" alt="横排竖排切换"></p>
+<p align="center"><img src="docs/v8/02.gif" width="640" alt="横排竖排切换演示"></p>
+
+### 2. 朗读效果
+
+软件提供了上百种朗读特效，可以选自己喜欢的朗读效果。
+
+<p align="center"><img src="docs/v8/03.png" width="640" alt="朗读效果面板"></p>
+<p align="center"><img src="docs/v8/04.gif" width="640" alt="朗读效果演示 1"><br><img src="docs/v8/05.gif" width="640" alt="朗读效果演示 2"><br><img src="docs/v8/06.gif" width="640" alt="朗读效果演示 3"></p>
+
+<details>
+<summary>其它朗读效果演示（7 个动图）</summary>
+
+<p align="center">
+<img src="docs/v8/07.gif" width="640" alt="朗读效果 4"><br>
+<img src="docs/v8/08.gif" width="640" alt="朗读效果 5"><br>
+<img src="docs/v8/09.gif" width="640" alt="朗读效果 6"><br>
+<img src="docs/v8/10.gif" width="640" alt="朗读效果 7"><br>
+<img src="docs/v8/11.gif" width="640" alt="朗读效果 8"><br>
+<img src="docs/v8/12.gif" width="640" alt="朗读效果 9"><br>
+<img src="docs/v8/13.gif" width="640" alt="朗读效果 10">
+</p>
+
+</details>
+
+### 3. 页面效果
+
+页面也提供了上百种效果。
+
+<p align="center"><img src="docs/v8/14.png" width="640" alt="页面效果面板"><br><img src="docs/v8/15.png" width="640" alt="页面效果列表"></p>
+
+<details>
+<summary>页面效果演示（2 个动图）</summary>
+
+<p align="center">
+<img src="docs/v8/16.gif" width="640" alt="页面效果演示 1"><br>
+<img src="docs/v8/17.gif" width="640" alt="页面效果演示 2">
+</p>
+
+</details>
+
+### 4. 人物索引
+
+切换到工具主面板，其中有人物索引功能。第一次点击时，会分析本书出现的各种人物；双击台词，会跳到对应的正文台词处。
+
+<p align="center"><img src="docs/v8/18.png" width="640" alt="人物索引"><br><img src="docs/v8/19.png" width="640" alt="人物索引跳转正文"></p>
+
+### 5. 全书搜索
+
+点击「全书搜索」，搜索到后双击，即可跳转到对应的正文处。
+
+<p align="center"><img src="docs/v8/20.gif" width="640" alt="全书搜索演示"></p>
+
+### 6. 摘录本
+
+选中文字，右键或在面板中选择「收藏摘录」；点击摘录本，即可跳到对应摘录处。
+
+<p align="center"><img src="docs/v8/21.png" width="640" alt="收藏摘录"><br><img src="docs/v8/22.png" width="640" alt="摘录本"><br><img src="docs/v8/23.png" width="640" alt="跳到摘录处"></p>
+
+### 7. 最近在读
+
+点击「最近在读」，双击某项即可进入对应章节。
+
+<p align="center"><img src="docs/v8/24.png" width="640" alt="最近在读"></p>
+
+### 8. 批注列表
+
+点击「批注列表」，弹出标注对话框，选择开启标注；之后选中文字就会弹出各种颜色的快速标注。
+
+<p align="center"><img src="docs/v8/25.png" width="640" alt="批注列表"></p>
+
+### 9. 行线、段线设置
+
+<p align="center"><img src="docs/v8/26.png" width="640" alt="行线段线设置"></p>
+
+### 10. 朗读倒计时
+
+可设置朗读多久时间，到点自动停止。
+
+<p align="center"><img src="docs/v8/27.png" width="640" alt="朗读倒计时"><br><img src="docs/v8/28.png" width="640" alt="朗读时长设置"></p>
+
+### 11. 关注某本书
+
+右键「关注本书」，可将本书加入关注列表。
+
+<p align="center"><img src="docs/v8/29.png" width="640" alt="关注本书"></p>
+
+### 12. 书签
+
+在正文中右键，可加入书签；点击书签按钮查看；在某个书签处右键「打开书签」，即可打开对应章节。
+
+<p align="center"><img src="docs/v8/30.png" width="640" alt="加入书签"><br><img src="docs/v8/31.png" width="640" alt="书签列表"><br><img src="docs/v8/32.png" width="640" alt="打开书签"></p>
+
+> 关于本地网站、生成 MP3 及字幕、生成手机 APP、AI 伴读等既有功能，见下方「主要功能」与[使用说明](使用说明.md)。
 
 ## 主要功能
 
