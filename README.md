@@ -25,7 +25,10 @@
 
 ## V8.0 新增功能（图文介绍）
 
-8.0 新增了竖排阅读、上百种朗读与页面效果，以及人物索引、全书搜索、摘录本、最近在读、批注列表、朗读倒计时、书签等功能。以下逐项演示。
+8.0 新增了竖排阅读、上百种朗读与页面效果，以及人物索引、全书搜索、摘录本、最近在读、批注列表、朗读倒计时、书签等功能。以下逐项演示，共 12 项。
+
+> **方式一：在 GitHub 直接读（推荐）** —— 就在本页下方，图文齐全、动图可直接播放。
+> **方式二：在微信里读** —— [有声小说书屋 8.0 新功能介绍](https://mp.weixin.qq.com/s/X5GaQn-jc_KIJsx6ytSGZg)（手机上打开更方便，需在微信内阅读）。
 
 ### 1. 横排、竖排自由切换
 
@@ -146,7 +149,7 @@
 
 ## 使用说明
 
-配套 9 篇图文教程，两种阅读方式，内容一致。
+配套 9 篇图文教程 + 1 篇 8.0 新功能介绍，两种阅读方式，内容一致。
 
 ### 方式一：在 GitHub 直接读（推荐）
 
@@ -161,6 +164,7 @@
 | 7 | 如何搜索书中内容 | [docs/07](docs/07-使用简介7.md) |
 | 8 | 如何将 TXT 小说生成有声 MP3 及对应字幕 | [docs/08](docs/08-使用简介8.md) |
 | 9 | 多角色语音朗读 TXT 小说 | [docs/09](docs/09-使用简介9.md) |
+| 10 | **有声小说书屋 8.0 新功能介绍（图文）** | [见上文](#v80-新增功能图文介绍) |
 
 ### 方式二：在微信里读
 
@@ -172,7 +176,8 @@
 6. [使用简介 6｜如何 AI 伴读？](https://mp.weixin.qq.com/s?__biz=MzYzMTYyMTg0Mg==&mid=2247485882&idx=1&sn=8b3d46e5ea50a47f9206382f1d1ef7c4&scene=21#wechat_redirect)
 7. [使用简介 7｜如何搜索书中内容](https://mp.weixin.qq.com/s?__biz=MzYzMTYyMTg0Mg==&mid=2247485892&idx=1&sn=9fb1e8c0dc5561cb0ca645e2d4edd772&scene=21#wechat_redirect)
 8. [使用简介 8｜如何将 TXT 小说生成有声 MP3 及对应字幕](https://mp.weixin.qq.com/s?__biz=MzYzMTYyMTg0Mg==&mid=2247486114&idx=1&sn=3566a25621f412f1d1dc6f21ce738f4b&scene=21#wechat_redirect)
-9. [使用简介 9｜多角色语音朗读 TXT 小说](https://mp.weixin.qq.com/s/o9zVKz-YLwVpCoM03N-fbA)
+9. [使用简介 9｜多角色语音朗读 TXT 小说](https://mp.weixin.qq.com/s?__biz=MzYzMTYyMTg0Mg==&mid=2247486372&idx=1&sn=547943380709fd7fa96742b1b16d3666&scene=21#wechat_redirect)
+10. [有声小说书屋 8.0 新功能介绍](https://mp.weixin.qq.com/s/X5GaQn-jc_KIJsx6ytSGZg)
 
 > 微信链接在电脑浏览器里打开常提示「环境异常」，复制到微信中打开即可。
 
