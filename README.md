@@ -11,7 +11,8 @@
 
 | 文件 | 说明 | 大小 |
 | --- | --- | --- |
-| [有声小说书屋V8.0.zip](https://github.com/shuilan0066/youshengshuwu/raw/main/有声小说书屋V8.0.zip) | 完整压缩包（含主程序、control、HTML、藏书库），解压即用 | 约 30 MB |
+| [有声小说书屋V8.0.zip](https://github.com/shuilan0066/youshengshuwu/releases/download/V8.0/V8.0.zip) | 完整压缩包（Release 直链，推荐） | 约 30 MB |
+| [有声小说书屋V8.0.zip](https://github.com/shuilan0066/youshengshuwu/raw/main/有声小说书屋V8.0.zip) | 完整压缩包（仓库内下载） | 约 30 MB |
 
 当前版本：**V8.0**（主程序 8.0.0.0）
 
