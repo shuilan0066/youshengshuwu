@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>有声小说书屋 8.0 新功能介绍</title>
+<style>
+  body{margin:0;padding:0 16px 60px;background:#f6f6f4;color:#222;
+       font:16px/1.85 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;}
+  .wrap{max-width:900px;margin:0 auto;background:#fff;padding:36px 40px 50px;
+        box-shadow:0 1px 6px rgba(0,0,0,.08);border-radius:4px;}
+  h1{font-size:28px;margin:0 0 18px;padding-bottom:14px;border-bottom:2px solid #d8b46a;}
+  h2{font-size:21px;margin:44px 0 12px;padding-left:11px;border-left:4px solid #d8b46a;}
+  p{margin:10px 0;}
+  img{display:block;max-width:100%;height:auto;margin:16px auto;border-radius:4px;
+      box-shadow:0 1px 4px rgba(0,0,0,.12);cursor:zoom-in;}
+  .note{background:#fdf8ec;border-left:4px solid #d8b46a;padding:12px 16px;margin:18px 0;font-size:15px;}
+  a{color:#8a6a1f;}
+  .dl{background:#f7f7f5;border:1px solid #e3e3df;padding:16px 20px;border-radius:4px;font-size:15px;word-break:break-all;}
+  .dl li{margin:6px 0;}
+  hr{border:0;border-top:1px solid #eee;margin:40px 0;}
+  #mask{display:none;position:fixed;inset:0;background:rgba(0,0,0,.88);z-index:99;cursor:zoom-out;
+        text-align:center;padding:20px;box-sizing:border-box;}
+  #mask img{max-width:100%;max-height:100%;margin:0 auto;box-shadow:none;border-radius:0;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>有声小说书屋 8.0 新功能介绍</h1>
+
+<div class="note">
+有声小说书屋 8.0 新增了竖排方式、各种显示效果、人物索引、全书搜索、摘录本、最近在读、朗读倒计时等多种功能。<br>
+本文只讲 8.0 新增的部分，共 12 项；生成本地网站、手机 APP、AI 伴读、导出 MP3 与字幕等既有功能，见 <a href="使用说明.md">使用说明</a>。
+</div>
+
+<h2>1. 横排、竖排自由切换</h2>
+<p>正文可以在横排与竖排之间随时切换，读古典小说时竖排更对味。</p>
+<img src="docs/v8/01.png" alt="横排竖排切换">
+<img src="docs/v8/02.gif" alt="横排竖排切换演示">
+
+<h2>2. 朗读效果</h2>
+<p>软件提供了上百种朗读特效，可以选自己喜欢的朗读效果。</p>
+<img src="docs/v8/03.png" alt="朗读效果面板">
+<img src="docs/v8/04.gif" alt="朗读效果演示1">
+<img src="docs/v8/05.gif" alt="朗读效果演示2">
+<img src="docs/v8/06.gif" alt="朗读效果演示3">
+<img src="docs/v8/07.gif" alt="朗读效果演示4">
+<img src="docs/v8/08.gif" alt="朗读效果演示5">
+<img src="docs/v8/09.gif" alt="朗读效果演示6">
+<img src="docs/v8/10.gif" alt="朗读效果演示7">
+<img src="docs/v8/11.gif" alt="朗读效果演示8">
+<img src="docs/v8/12.gif" alt="朗读效果演示9">
+<img src="docs/v8/13.gif" alt="朗读效果演示10">
+
+<h2>3. 页面效果</h2>
+<p>页面也提供了上百种效果，配色、背景、版式都能换。</p>
+<img src="docs/v8/14.png" alt="页面效果面板">
+<img src="docs/v8/15.png" alt="页面效果列表">
+<img src="docs/v8/16.gif" alt="页面效果演示1">
+<img src="docs/v8/17.gif" alt="页面效果演示2">
+
+<h2>4. 人物索引</h2>
+<p>切换到工具主面板，里面有人物索引功能。第一次点击时，会分析本书出现的各种人物；双击台词，会跳到对应的正文台词处。读人物多的长篇时最实用。</p>
+<img src="docs/v8/18.png" alt="人物索引">
+<img src="docs/v8/19.png" alt="人物索引跳转正文">
+
+<h2>5. 全书搜索</h2>
+<p>点击「全书搜索」，搜索到后双击，即可跳转到对应的正文处，不用先翻章节。</p>
+<img src="docs/v8/20.gif" alt="全书搜索">
+
+<h2>6. 摘录本</h2>
+<p>选择文字，右键或在面板中「收藏摘录」即可；点击摘录本，就会跳到对应摘录处。</p>
+<img src="docs/v8/21.png" alt="收藏摘录">
+<img src="docs/v8/22.png" alt="摘录本">
+<img src="docs/v8/23.png" alt="跳到摘录处">
+
+<h2>7. 最近在读</h2>
+<p>点击「最近在读」，双击某项即可进入对应章节，几本书交替读时很方便。</p>
+<img src="docs/v8/24.png" alt="最近在读">
+
+<h2>8. 批注列表</h2>
+<p>点击「批注列表」，弹出标注对话框，选择开启标注；这样选择文字后，就会弹出各种颜色的快速标注。</p>
+<img src="docs/v8/25.png" alt="批注列表">
+
+<h2>9. 行线、段线设置</h2>
+<p>行线与段线的显示可以单独调整，长时间阅读更省眼。</p>
+<img src="docs/v8/26.png" alt="行线段线设置">
+
+<h2>10. 朗读倒计时</h2>
+<p>可以设置朗读多久时间，到点自动停止，睡前听书不用担心放着放到天亮。</p>
+<img src="docs/v8/27.png" alt="朗读倒计时">
+<img src="docs/v8/28.png" alt="朗读时长设置">
+
+<h2>11. 关注某本书</h2>
+<p>右键「关注本书」，即可把本书加入关注列表，常看的书集中管理。</p>
+<img src="docs/v8/29.png" alt="关注本书">
+
+<h2>12. 书签</h2>
+<p>在正文中右键即可加入书签；点击书签按钮查看；在某个书签处右键「打开书签」，可以打开对应章节。</p>
+<img src="docs/v8/30.png" alt="加入书签">
+<img src="docs/v8/31.png" alt="书签列表">
+<img src="docs/v8/32.png" alt="打开书签">
+
+<hr>
+
+<h2>下载与说明</h2>
+<div class="dl">
+<ul>
+<li>下载（Release 直链，推荐）：<a href="https://github.com/shuilan0066/youshengshuwu/releases/download/V8.0/V8.0.zip">V8.0.zip</a></li>
+<li>下载（仓库直链）：<a href="https://raw.githubusercontent.com/shuilan0066/youshengshuwu/main/%E6%9C%89%E5%A3%B0%E5%B0%8F%E8%AF%B4%E4%B9%A6%E5%B1%8BV8.0.zip">有声小说书屋V8.0.zip</a></li>
+<li>大小约 30 MB，解压即用，无需安装</li>
+<li>Windows 提示「未知开发者」时，选「更多信息 → 仍要运行」</li>
+<li>软件本地运行，不上传书籍内容</li>
+</ul>
+</div>
+<p>官网：<a href="https://www.gudianxiaoshuo.com">www.gudianxiaoshuo.com</a><br>
+仓库：<a href="https://github.com/shuilan0066/youshengshuwu">github.com/shuilan0066/youshengshuwu</a><br>
+视频教程：<a href="https://www.bilibili.com/video/BV1Z5411R7oB/">B 站</a><br>
+联系方式：shuilan0066@126.com</p>
+
+</div>
+
+<div id="mask"><img id="big" alt=""></div>
+<script>
+document.addEventListener('click',function(e){
+  var m=document.getElementById('mask');
+  if(e.target.tagName==='IMG'&&e.target.id!=='big'){
+    document.getElementById('big').src=e.target.src;m.style.display='block';
+  }else if(m.style.display==='block'){m.style.display='none';}
+});
+</script>
+</body>
+</html>
