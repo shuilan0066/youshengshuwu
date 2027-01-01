@@ -201,7 +201,11 @@
 
 ### 方式三：跟着视频操作
 
+- [使用介绍视频｜有声小说书屋，学英语的新方法](https://github.com/shuilan0066/youshengshuwu/releases/download/V8.4/guide-english-reading.mp4)（11 分 48 秒）—— 英文原著导入、逐句精读、双击标注、一键标出四六级词、生词本复习的完整演示。
+- [使用介绍视频｜有声小说书屋 8.0 功能演示](https://github.com/shuilan0066/youshengshuwu/releases/download/V8.4/guide-8.0-demo.mp4)（6 分 55 秒）—— 竖排阅读、朗读与页面效果、人物索引、摘录本、书签等 8.0 功能一览。
 - [电脑上听书的软件，有声小说书屋](https://www.bilibili.com/video/BV1Z5411R7oB/)（B 站，约 3 万播放）—— 从安装、导入到朗读与生成本地网站的完整演示，适合先看一遍再上手。
+
+> 上面两条为软件内的使用介绍视频，放在 Release 附件里（约 44 MB / 26 MB），点开即可在线播放；手机上建议用浏览器打开。
 
 更完整的汇总说明见 [使用说明.md](使用说明.md)。
 
